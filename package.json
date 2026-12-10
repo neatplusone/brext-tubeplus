@@ -1,0 +1,13 @@
+{
+  "name": "tubeplus",
+  "version": "0.1.0",
+  "description": "Lightweight YouTube enhancer for Firefox and Chrome",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "build:firefox": "node build.js firefox",
+    "build:chrome": "node build.js chrome",
+    "package": "node build.js --package",
+    "clean": "rm -rf dist"
+  }
+}

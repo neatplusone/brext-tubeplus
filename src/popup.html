@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>tubeplus</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <h1>tubeplus</h1>
+  <form id="f">
+    <label>Default speed
+      <input type="number" name="defaultSpeed" min="0.25" max="16" step="0.05">
+    </label>
+    <label>Wheel step
+      <input type="number" name="speedStep" min="0.01" max="1" step="0.01">
+    </label>
+    <label class="check"><input type="checkbox" name="rememberSpeed"> Start new videos at last used speed</label>
+    <label class="check"><input type="checkbox" name="cassettePitch"> Cassette pitch (faster = higher)</label>
+    <label>Default volume boost (%)
+      <input type="number" name="defaultBoost" min="100" max="600" step="10">
+    </label>
+    <label>Cinema darkness
+      <input type="range" name="cinemaOpacity" min="0.3" max="1" step="0.05">
+    </label>
+    <label class="check"><input type="checkbox" name="autoCinema"> Auto cinema while playing</label>
+  </form>
+  <p class="hint">Speed button: wheel = ±step, click = 1× ⇄ default, middle-click = default.<br>
+  Boost button: wheel = ±10%, click = on/off. Screenshot: shift-click copies.</p>
+  <button id="reset" type="button">Reset to defaults</button>
+  <script src="defaults.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
