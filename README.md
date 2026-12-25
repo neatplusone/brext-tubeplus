@@ -2,7 +2,7 @@
 
 A small YouTube player add-on for Firefox and Chrome. It covers the handful of Enhancer for YouTube features I actually use, with no dependencies and no tracking. It is about 900 lines of plain JS, CSS and HTML.
 
-<a href="https://go8.eu/app/tubeplus"><img src=".github/go8-firefox-chromium.svg" alt="Download from go8 for Firefox and Chromium" height="48"></a>
+<a href="https://go8.eu/app/tubeplus"><img src="https://go8.eu/badge/tubeplus.svg" alt="Download from go8" height="48"></a>
 
 Also on [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/np1-tubeplus/).
 
