@@ -2,6 +2,10 @@
 
 A small YouTube player add-on for Firefox and Chrome. It covers the handful of Enhancer for YouTube features I actually use, with no dependencies and no tracking. It is about 900 lines of plain JS, CSS and HTML.
 
+<a href="https://go8.eu/app/tubeplus"><img src=".github/go8-firefox-chromium.svg" alt="Download from go8 for Firefox and Chromium" height="48"></a>
+
+Also on [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/np1-tubeplus/).
+
 ## Features
 
 - **Default speed**: every new video starts at your speed (1.75× out of the box), because YouTube forgets it. The extension owns the rate, so YouTube resetting it after ads, quality switches or source reloads gets undone. Speeds you pick in YouTube's own speed menu, speed slider or `Shift+<` / `Shift+>` are respected. Live streams always play at 1×.
